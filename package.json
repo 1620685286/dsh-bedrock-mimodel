@@ -1,0 +1,31 @@
+{
+  "name": "@local/dsh-bedrock-mimodel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Convert per-face UV Blockbench/Bedrock cube models to Mine-imator with pixel-faithful baking and corrected rotations.",
+  "license": "Apache-2.0",
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "python",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "NOTICE.md",
+    "third_party"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

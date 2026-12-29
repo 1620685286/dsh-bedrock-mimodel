@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Bedrock to Mine-imator model bridge",
+    "description": "Pixel-faithful conversion of per-face UV Blockbench/Bedrock cube models to static Mine-imator models. Run b2m_convert with an unencrypted .json, .bbmodel, resource ZIP, or unpacked pack directory and its PNG; b2m_inspect reports geometry and texture shape. Each cube keeps its own independent atlas region and original colors, and multi-axis rotations are corrected for Mine-imator. Animations, encrypted YSM payloads, polygon meshes, and non-block shapes are not converted. Outputs are new bundles and existing paths are never overwritten."
+  }
+}

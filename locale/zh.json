@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "基岩版 / Blockbench 到 Mine-imator 模型桥",
+    "description": "把逐面 UV 的 Blockbench/基岩版方块模型高保真转换为 Mine-imator 静态模型。用 b2m_convert 转换未加密的 .json、.bbmodel、资源 ZIP 或解包目录，并指定原皮 PNG；b2m_inspect 可查看几何、UV 类型和模型列表。每个方块保留独立图集区域与原始颜色，多轴旋转会针对 Mine-imator 校正。不转换动画、加密 YSM、多边形网格或非方块形状；每次写入新目录，不覆盖已有文件。"
+  }
+}
